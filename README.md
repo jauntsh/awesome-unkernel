@@ -93,6 +93,7 @@ unkernel boots Linux to a shell in under a second, in a browser tab or from Node
 - [Undroid 16](https://github.com/Albermonte/undroid) - Android 16 in a browser tab with microG in place of Google Play services, built from the Undroid above ([demo](https://undroid.run/)).
 - [unkernelos](https://github.com/TheSamLePirate/unkernelos) - A graphical Linux desktop and AI coding studio.
 - [vibeOS](https://github.com/caffeinum/vibeOS) - An AI-native desktop where every window is written on demand, with an experimental unkernel engine.
+- [wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) - Android 17 (LineageOS 24) in a browser tab, restored from a snapshot of a booted phone, with WebGL 2 rendering and internet access ([demo](https://wasmdroid.dev/)).
 - [WibWob-DOS](https://github.com/j-greig/wibandwob-dos-tvision) - A Turbo Vision "symbient" OS that boots as unkernel's user space.
 
 ## Apps in the browser
